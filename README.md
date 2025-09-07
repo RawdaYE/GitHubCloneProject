@@ -1,1 +1,1 @@
-This is the description of my repo
+Objecctive: Practice branching, making changes, and resolving merge conflicts
